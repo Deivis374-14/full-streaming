@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Full Streaming - Tienda Online</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- ENCABEZADO -->
+  <header>
+    <h1>🎬 Full Streaming 🎶</h1>
+    <p>Compra de manera segura con nosotros, 100% recomendados</p>
+    <nav>
+      <a href="#entretenimiento">Entretenimiento</a>
+      <a href="#musica">Música</a>
+      <a href="#educacion">Educación</a>
+      <a href="#carrito">Carrito</a>
+    </nav>
+  </header>
+
+  <!-- BANNER -->
+  <section id="banner">
+    <h2>Disfruta tus series, música y cursos favoritos</h2>
+    <p>Compra fácil y rápido con pago directo por WhatsApp 📲</p>
+    <button onclick="window.location.href='#entretenimiento'">Ver Servicios</button>
+  </section>
+
+  <!-- ENTRETENIMIENTO -->
+  <section id="entretenimiento">
+    <h2>❗ ENTRETENIMIENTO Y TELEVISIÓN ❗</h2>
+    <table>
+      <tr><th>Servicio</th><th>Plan</th><th>Precio</th><th>Acción</th></tr>
+      <tr><td>Netflix</td><td>1 pantalla 30 días (Genérica)</td><td>$11.250</td><td><button onclick="agregarCarrito('Netflix Genérica 30d', 11250)">Agregar</button></td></tr>
+      <tr><td>Netflix</td><td>Cuenta completa (Original)</td><td>$75.000</td><td><button onclick="agregarCarrito('Netflix Completa', 75000)">Agregar</button></td></tr>
+      <tr><td>Amazon Prime</td><td>1 pantalla 30 días</td><td>$4.500</td><td><button onclick="agregarCarrito('Amazon Prime 30d', 4500)">Agregar</button></td></tr>
+      <tr><td>Disney Plus</td><td>1 pantalla Premium (Original)</td><td>$11.250</td><td><button onclick="agregarCarrito('Disney Plus Premium', 11250)">Agregar</button></td></tr>
+      <tr><td>HBO Max</td><td>Cuenta completa</td><td>$14.250</td><td><button onclick="agregarCarrito('HBO Max Completa', 14250)">Agregar</button></td></tr>
+    </table>
+  </section>
+
+  <!-- MUSICA Y ARTE -->
+  <section id="musica">
+    <h2>❗ MÚSICA Y ARTE ❗</h2>
+    <table>
+      <tr><th>Servicio</th><th>Plan</th><th>Precio</th><th>Acción</th></tr>
+      <tr><td>Spotify</td><td>1 mes</td><td>$15.750</td><td><button onclick="agregarCarrito('Spotify 1 mes', 15750)">Agregar</button></td></tr>
+      <tr><td>YouTube Premium</td><td>3 meses</td><td>$34.500</td><td><button onclick="agregarCarrito('YouTube Premium 3m', 34500)">Agregar</button></td></tr>
+      <tr><td>Canva</td><td>90 días</td><td>$21.000</td><td><button onclick="agregarCarrito('Canva 90d', 21000)">Agregar</button></td></tr>
+    </table>
+  </section>
+
+  <!-- EDUCACION -->
+  <section id="educacion">
+    <h2>❗ EDUCACIÓN ❗</h2>
+    <table>
+      <tr><th>Servicio</th><th>Plan</th><th>Precio</th><th>Acción</th></tr>
+      <tr><td>Duolingo Pro</td><td>30 días</td><td>$7.500</td><td><button onclick="agregarCarrito('Duolingo Pro 30d', 7500)">Agregar</button></td></tr>
+      <tr><td>ChatGPT</td><td>30 días</td><td>$25.500</td><td><button onclick="agregarCarrito('ChatGPT 30d', 25500)">Agregar</button></td></tr>
+    </table>
+  </section>
+
+  <!-- CARRITO -->
+  <section id="carrito">
+    <h2>🛒 Carrito de Compras</h2>
+    <ul id="listaCarrito"></ul>
+    <p id="total"></p>
+    <button onclick="finalizarCompra()">Finalizar Compra</button>
+  </section>
+
+  <!-- PIE DE PÁGINA -->
+  <footer>
+    <p>📧 monosjose8@gmail.com | 📱 WhatsApp: +57 321 831 4345</p>
+  </footer>
+</body>
+</html>
